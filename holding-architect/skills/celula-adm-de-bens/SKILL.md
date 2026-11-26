@@ -1,6 +1,6 @@
 ---
 name: celula-adm-de-bens
-description: Desenha a Administradora de Bens — celula de RENDA ATIVA (holding mista LTDA 98/2: socio patrimonial 98% + Holding de Participacoes 2% PJ para distribuicao PJ->PJ isenta de IRRF, art. 10 Lei 9.249/95; CNAE 6462-0/00 + secundario 68.10-2/02 aluguel de imoveis proprios; Golden Share do patrimonial; inalienabilidade 15 anos). Use quando o operador disser "adm de bens", "administradora de bens", "holding que recebe aluguel", "celula que opera o patrimonio", "holding mista", "monta a ADM", "vou reaproveitar a holding que ja existe", ou ao definir a celula que administra patrimonio que GERA renda. Entrega os parametros e a fundamentacao da celula — o instrumento e do contrato-social-holding.
+description: Desenha a Administradora de Bens — celula de RENDA ATIVA (holding mista LTDA 98/2 — socio patrimonial 98% + Holding de Participacoes 2% PJ para distribuicao PJ->PJ isenta de IRRF, art. 10 Lei 9.249/95; CNAE 6462-0/00 + secundario 68.10-2/02 aluguel de imoveis proprios; Golden Share do patrimonial; inalienabilidade 15 anos). Use quando o operador disser "adm de bens", "administradora de bens", "holding que recebe aluguel", "celula que opera o patrimonio", "holding mista", "monta a ADM", "vou reaproveitar a holding que ja existe", ou ao definir a celula que administra patrimonio que GERA renda. Entrega os parametros e a fundamentacao da celula — o instrumento e do contrato-social-holding.
 ---
 
 # CELULA ADM DE BENS — administracao ativa (holding mista)

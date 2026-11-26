@@ -1,6 +1,6 @@
 ---
 name: integralizacao-de-imoveis
-description: Estrutura a integralização de imóveis no capital da holding — descrição por matrícula que a junta aceita, imunidade de ITBI (Tema 796 STF, só até o capital integralizado), atividade preponderante (postura honesta), ganho de capital custo (DIRPF) × mercado e a decisão de quanto integralizar. Use quando o operador pedir "integraliza o imóvel", "coloca o imóvel no capital", "imunidade de ITBI", "Tema 796", "quanto do imóvel integralizar", "integralização pela DIRPF", "transfere o imóvel pra holding" ou "registro do imóvel na matrícula". Cross-link soft: direito-imobiliario (registral fino) e tributario-societario (planejamento). O contrato/alteração em si é do contrato-social-holding / alteracao-contratual.
+description: Estrutura a integralização de imóveis no capital da holding — descrição por matrícula que a junta aceita, imunidade de ITBI (Tema 796 STF, só até o capital integralizado), atividade preponderante (postura honesta), ganho de capital custo (DIRPF) × mercado e a decisão de quanto integralizar. Use quando o operador pedir "integraliza o imóvel", "coloca o imóvel no capital", "imunidade de ITBI", "Tema 796", "quanto do imóvel integralizar", "integralização pela DIRPF", "transfere o imóvel pra holding" ou "registro do imóvel na matrícula". Cross-link soft — direito-imobiliario (registral fino) e tributario-societario (planejamento). O contrato/alteração em si é do contrato-social-holding / alteracao-contratual.
 ---
 
 # Integralização de Imóveis no Capital

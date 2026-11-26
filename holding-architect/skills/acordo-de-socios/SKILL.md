@@ -1,6 +1,6 @@
 ---
 name: acordo-de-socios
-description: Redige acordo de sócios/acionistas da holding — voto, controle, tag along, drag along, direito de preferência (RoFR), lock-up, saída de deadlock e apuração de haveres — com a força do art. 118 da LSA e a ponte para a LTDA (regência supletiva pela LSA, art. 1.053 CC). Use quando o operador pedir "acordo de sócios", "acordo de acionistas", "acordo de quotistas", "pool de voto", "tag/drag along", "direito de preferência entre sócios", "lock-up", "cláusula de deadlock", "put/call" ou governança de família com sócios em conflito. Fecha por suprema-corte-holding. Cross-link soft: protocolo-familiar (governança moral) e estatuto-e-atos-sa (quando o veículo é S.A.).
+description: Redige acordo de sócios/acionistas da holding — voto, controle, tag along, drag along, direito de preferência (RoFR), lock-up, saída de deadlock e apuração de haveres — com a força do art. 118 da LSA e a ponte para a LTDA (regência supletiva pela LSA, art. 1.053 CC). Use quando o operador pedir "acordo de sócios", "acordo de acionistas", "acordo de quotistas", "pool de voto", "tag/drag along", "direito de preferência entre sócios", "lock-up", "cláusula de deadlock", "put/call" ou governança de família com sócios em conflito. Fecha por suprema-corte-holding. Cross-link soft — protocolo-familiar (governança moral) e estatuto-e-atos-sa (quando o veículo é S.A.).
 ---
 
 # Acordo de Sócios / Acionistas

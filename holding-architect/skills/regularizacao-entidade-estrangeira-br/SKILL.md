@@ -1,6 +1,6 @@
 ---
 name: regularizacao-entidade-estrangeira-br
-description: Executa a PONTA BRASILEIRA que faz uma entidade estrangeira (ex.: LLC de Delaware) virar apta a ser sócia de holding BR — apostila da Haia (Dec 8.660/2016 + Res. CNJ 228/2016), tradução juramentada (Dec 13.609/1943, CC 224, CPC 192) e CNPJ da estrangeira na RFB (IN RFB 2.119/2022, Natureza Jurídica 221-6, representante domiciliado no Brasil art. 6º §1º + declaração de beneficiário final). A ABERTURA lá fora é parceiro in loco. Use quando o operador disser "preciso do CNPJ da empresa estrangeira", "apostila", "tradução juramentada dos documentos", "como registrar a LLC no Brasil", "documentos da offshore no Brasil", "beneficiário final", "/offshore regularizacao".
+description: Executa a PONTA BRASILEIRA que faz uma entidade estrangeira (ex. — LLC de Delaware) virar apta a ser sócia de holding BR — apostila da Haia (Dec 8.660/2016 + Res. CNJ 228/2016), tradução juramentada (Dec 13.609/1943, CC 224, CPC 192) e CNPJ da estrangeira na RFB (IN RFB 2.119/2022, Natureza Jurídica 221-6, representante domiciliado no Brasil art. 6º §1º + declaração de beneficiário final). A ABERTURA lá fora é parceiro in loco. Use quando o operador disser "preciso do CNPJ da empresa estrangeira", "apostila", "tradução juramentada dos documentos", "como registrar a LLC no Brasil", "documentos da offshore no Brasil", "beneficiário final", "/offshore regularizacao".
 ---
 
 # REGULARIZAÇÃO DA ENTIDADE ESTRANGEIRA NO BRASIL

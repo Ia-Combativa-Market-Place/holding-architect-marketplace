@@ -1,6 +1,6 @@
 ---
 name: protocolo-familiar
-description: Redige o protocolo/acordo de governança familiar da holding — os 3 círculos (família × propriedade × gestão), conselho de família × administração, missão/valores, política de entrada de familiares, dividendos e sucessão — dizendo com honestidade o que vincula juridicamente e o que é pacto moral. Use quando o operador pedir "protocolo familiar", "governança da família", "acordo de família", "conselho de família", "constituição familiar", "política de sucessão da família", "regras para os herdeiros na empresa" ou "separar família e negócio". Não substitui contrato social nem acordo de sócios: cláusulas com força jurídica migram para contrato-social-holding / acordo-de-socios; a legítima e o testamento seguem o direito das sucessões.
+description: Redige o protocolo/acordo de governança familiar da holding — os 3 círculos (família × propriedade × gestão), conselho de família × administração, missão/valores, política de entrada de familiares, dividendos e sucessão — dizendo com honestidade o que vincula juridicamente e o que é pacto moral. Use quando o operador pedir "protocolo familiar", "governança da família", "acordo de família", "conselho de família", "constituição familiar", "política de sucessão da família", "regras para os herdeiros na empresa" ou "separar família e negócio". Não substitui contrato social nem acordo de sócios — cláusulas com força jurídica migram para contrato-social-holding / acordo-de-socios; a legítima e o testamento seguem o direito das sucessões.
 ---
 
 # Protocolo / Governança Familiar
