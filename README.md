@@ -20,7 +20,7 @@ Marketplace oficial do **holding-architect** (IA Combativa).
 ## Instalação
 
 1. Settings → Plugins → Pessoal → **+**
-2. Cole: `https://github.com/sbroggioadv/holding-architect-marketplace`
+2. Cole: `https://github.com/Ia-Combativa-Market-Place/holding-architect-marketplace`
 3. Instale `holding-architect`
 4. `/start-holding` → `/holding-master`
 
